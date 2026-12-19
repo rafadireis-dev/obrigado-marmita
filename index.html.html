@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pedido confirmado | Marmita Fitness</title>
+<style>
+  :root {
+    --bg: #f6f8f3;
+    --ink: #1d2a22;
+    --muted: #55645a;
+    --green: #1f7a4d;
+    --orange: #e8772e;
+    --line: #d9e1d6;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.55;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+  }
+  main { width: 100%; max-width: 560px; }
+  .check {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--green);
+    display: grid; place-items: center;
+    margin-bottom: 20px;
+  }
+  .check svg { width: 28px; height: 28px; stroke: #fff; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 28px; max-width: 46ch; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--orange);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+  }
+  .card h2 { font-size: 1.05rem; margin: 0 0 8px; }
+  .card p, .card li { margin: 0; color: var(--muted); font-size: 0.98rem; }
+  .card ul { margin: 6px 0 0; padding-left: 20px; }
+  .card li + li { margin-top: 4px; }
+  .foot { margin-top: 24px; font-size: 0.92rem; color: var(--muted); }
+  a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="check" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+  </div>
+  <h1>Pedido confirmado</h1>
+  <p class="lead">Obrigado pela compra. O acesso ao seu material chega por e-mail em alguns minutos.</p>
+
+  <section class="card">
+    <h2>Não achou o e-mail?</h2>
+    <p>Procure na caixa de spam e na aba Promoções. Se ainda não chegou depois de 15 minutos, confira se o e-mail digitado na compra está correto.</p>
+  </section>
+
+  <section class="card">
+    <h2>O que você vai receber</h2>
+    <ul>
+      <li>Marmita Fitness: 150 Receitas para a Semana</li>
+      <li>Os materiais extras que você adicionou ao pedido, cada um em um e-mail com o seu link de acesso</li>
+    </ul>
+  </section>
+
+  <p class="foot">Os arquivos estão em PDF e abrem no celular, no tablet e no computador.</p>
+</main>
+</body>
+</html>
